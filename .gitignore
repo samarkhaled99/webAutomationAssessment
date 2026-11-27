@@ -1,0 +1,20 @@
+# Build output and generated reports
+target/
+allure-results/
+allure-report/
+test-output/
+# Allure command-line tool downloaded by allure-maven
+.allure/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Office lock files (created while a document is open)
+.~lock.*#
+~$*
+
+# OS files
+Thumbs.db
+.DS_Store
